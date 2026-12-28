@@ -1,0 +1,23 @@
+.agent-toolbar {display:flex;justify-content:space-between;gap:15px;margin:20px 0;flex-wrap:wrap;}
+.agent-grid {display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px;align-items:start;}
+.chat-panel {padding:0;overflow:hidden;}
+.chat-messages {min-height:360px;max-height:650px;overflow:auto;padding:28px;}
+.chat-message {margin-bottom:24px;font-size:15px;line-height:1.9;}
+.chat-message>div {white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f8f4;padding:16px 20px;border-radius:0 12px 12px 12px;}
+.chat-message.user>div {background:#edf2f7;}
+.chat-role {display:block;color:#6d8476;font-size:12px;margin-bottom:7px;font-weight:600;}
+.chat-compose {border-top:1px solid #e7eee8;padding:20px;background:#fbfdfb;}
+.chat-compose>div:last-child {display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:15px;flex-wrap:wrap;}
+.chat-compose small {font-size:12px;color:#85958a;}
+.trace-panel {padding:22px;}
+.trace-panel h3 {font-size:16px;margin:0 0 25px;}
+.trace-panel strong {font-size:14px;display:block;}
+.trace-panel code {font-size:12px;display:block;overflow-wrap:anywhere;margin:8px 0;}
+.trace-panel ol {padding-left:20px;font-size:13px;color:#738b7c;line-height:1.8;}
+.trace-panel pre {font-size:11px;max-height:280px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;}
+.agent-usage {border-top:1px solid #e3ece6;color:#6e8777;font-size:13px;margin-top:20px;padding-top:15px;}
+.agent-usage small {font-size:12px;color:#8a9c90;}
+.stream-caret {display:inline-block;width:5px;height:15px;background:#43976c;margin-left:4px;vertical-align:middle;}
+@media(max-width:1200px){.agent-grid{grid-template-columns:1fr}.trace-panel{width:100%}.chat-messages{max-height:520px}}
+
+.approval-card{border:1px solid #eedaa0;background:#fffdf3;border-radius:14px;padding:24px;margin:18px 0;display:flex;gap:20px;justify-content:space-between;align-items:end;flex-wrap:wrap}.approval-card h3{margin:12px 0}.approval-card p{font-size:12px;color:#857857}.approval-card dl{margin:12px 0;display:grid;gap:7px}.approval-card dl>div{display:flex;gap:14px}.approval-card dt{color:#7b775f;min-width:110px;font-size:13px}.approval-card dd{margin:0;word-break:break-word;font-size:13px}
